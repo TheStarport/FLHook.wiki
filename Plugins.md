@@ -6,40 +6,41 @@ The plugins are categories into three sections:
 3. Optional Plugins - Some server operators may want to use these but not the majority.
 
 # Essential Plugins
-* Cash Manager
-* Condata
-* Crash Catcher
-* Message
-* Rename
+## Cash Manager
+### Description
+## Condata
+## Crash Catcher
+## Message
+## Rename
 
 # Recommended Plugins
-* AFK Plugins
-* IP Ban
-* Kill Counter
-* Mail
-* Mark
-* Misc Commands
-* NPC Control
-* Pimpship
-* PvP
-* Tempban
+## AFK Plugins
+## IP Ban
+## Kill Counter
+## Mail
+## Mark
+## Misc Commands
+## NPC Control
+## Pimpship
+## PvP
+## Tempban
 
 # Optional Plugins
-* Anti Jump Disconnect
-* Arena
-* Base
-* Bounty Hunt
-* Cargo Drop
-* Cloak
-* Death Penalty
-* Event
-* Hyper Jump
-* Mining Control
-* Mobile Docking
-* Player Info
-* Purchase Restrictions
-* Stats
-* System Sensor
+## Anti Jump Disconnect
+## Arena
+## Base
+## Bounty Hunt
+## Cargo Drop
+## Cloak
+## Death Penalty
+## Event
+## Hyper Jump
+## Mining Control
+## Mobile Docking
+## Player Info
+## Purchase Restrictions
+## Stats
+## System Sensor
 
 
 
