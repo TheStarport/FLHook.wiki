@@ -6,8 +6,10 @@ The plugins are categories into three sections:
 3. Optional Plugins - Some server operators may want to use these but not the majority.
 
 # Essential Plugins
-* Cash Manager
-* Condata
+## Cash Manager
+### test
+## Condata
+#### test
 * Crash Catcher
 * Message
 * Rename
