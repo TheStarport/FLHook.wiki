@@ -63,6 +63,8 @@ extern "C" EXPORT void ExportPluginInfo(PluginInfo *pi) {
 
 In the above example, if PluginA is loaded when PluginB goes to load settings, "Hello World" will be logged to the console. But in this instance, anything can be sent from client ids to structs and large data types.
 
+**GOTCHYA:** You need to make sure that you import the header file with the communicator information from the calling plugins. In the above example, PluginB.cpp would need to import "../pluginA/pluginA.h" in order to work properly.
+
 ## But what about two way communication?
 Looking at the above example, you might be wondering about if plugins need to be alerted about a change. What if the rename plugin causes a character name to change, and there were numerous plugins that were tracking something based on a character name? Well for that reason, there is a Dispatch function built into the PluginCommunicator class.
 
