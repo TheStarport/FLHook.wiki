@@ -126,9 +126,10 @@ void __stdcall AEventHandler(int id, void* dataPack)
 extern "C" EXPORT void ExportPluginInfo(PluginInfo *pi) {
     pi->name("pluginB");
     // ...
-    pi->emplaceHook(HookedCall::FLHook__LoadSettings, &LoadSettings);
 
     // Notice that extra parameter on the end!
     communicator = static_cast<ACommunicator*>(PluginCommunicator::ImportPluginCommunicator(ACommunicator::pluginName), AEventHandler);
 }
 ```
+
+The above example will cause PluginB to log to the console "Setting 1", once LoadSettings is called within PluginA.
