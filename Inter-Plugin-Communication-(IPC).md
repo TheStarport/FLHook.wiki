@@ -88,6 +88,8 @@ class ACommunicator final : public PluiginCommunicator
 // PluginA.cpp
 ACommunicator::ACommunicator(std::string& plugin) : PluginCommunicator(plugin)
 {
+    // We don't need to put anything here in this example
+    // The constructor is only needed for registering callable functions (like in the above example), not event dispatches.
 }
 
 void LoadSettings()
