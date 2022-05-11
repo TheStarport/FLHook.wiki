@@ -7,7 +7,7 @@ To allow other plugins to call code from the executing plugin, you must create a
 Example:
 ```cpp
 // PluginA.h
-class ACommunicator final : public PluiginCommunicator
+class ACommunicator final : public PluginCommunicator
 {
     public:
         inline static const char* pluginName = "PluginA";
